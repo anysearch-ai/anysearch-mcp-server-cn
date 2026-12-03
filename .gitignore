@@ -1,0 +1,29 @@
+# Local API key (README documents ANYSEARCH_API_KEY in .env)
+.env
+.env.*
+
+# Local MCP client configs created while testing the README examples;
+# they may contain plaintext API keys
+.mcp.json
+opencode.json
+.agents/
+.codex/
+.cursor/
+.omp/
+.vscode/
+
+# Internal tooling
+.sisyphus/
+
+# Editors
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
